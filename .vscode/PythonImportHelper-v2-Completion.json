@@ -1,0 +1,196 @@
+[
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "etree",
+        "importPath": "lxml",
+        "description": "lxml",
+        "isExtraImport": true,
+        "detail": "lxml",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "EXCEL_FILE_PATH",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "EXCEL_FILE_PATH = Path(r\"D:\\Genis\\SCP_PRODUCTION\\input\\RADIO_DATA.xlsx\")\nOUTPUT_FILE_PATH = Path(r\"D:\\Genis\\SCP_PRODUCTION\\output\\newValidation_Result3.xlsx\")\nSHEET_NAME = \"Radio 4G\"\n# ===== Column mapping (dynamic) =====\nCOLUMN_MAP = {\n    \"ENODEBID\": [\"ENODEBID\", \"MRBTSID\", \"ENBID\"],\n    \"CELL_ID\": [\"CELL_ID\", \"CELLID\", \"CELL ID\", \"AC\"],\n    \"OPERATOR\": [\"OPERATOR\", \"OP\"],\n    \"MME_POOL\": [\"MME_POOL\", \"AI\"],\n    \"LTEM\": [\"LTEM\", \"BY\"],",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "OUTPUT_FILE_PATH",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "OUTPUT_FILE_PATH = Path(r\"D:\\Genis\\SCP_PRODUCTION\\output\\newValidation_Result3.xlsx\")\nSHEET_NAME = \"Radio 4G\"\n# ===== Column mapping (dynamic) =====\nCOLUMN_MAP = {\n    \"ENODEBID\": [\"ENODEBID\", \"MRBTSID\", \"ENBID\"],\n    \"CELL_ID\": [\"CELL_ID\", \"CELLID\", \"CELL ID\", \"AC\"],\n    \"OPERATOR\": [\"OPERATOR\", \"OP\"],\n    \"MME_POOL\": [\"MME_POOL\", \"AI\"],\n    \"LTEM\": [\"LTEM\", \"BY\"],\n    \"NBIOT\": [\"NBIOT\"],",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "SHEET_NAME",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "SHEET_NAME = \"Radio 4G\"\n# ===== Column mapping (dynamic) =====\nCOLUMN_MAP = {\n    \"ENODEBID\": [\"ENODEBID\", \"MRBTSID\", \"ENBID\"],\n    \"CELL_ID\": [\"CELL_ID\", \"CELLID\", \"CELL ID\", \"AC\"],\n    \"OPERATOR\": [\"OPERATOR\", \"OP\"],\n    \"MME_POOL\": [\"MME_POOL\", \"AI\"],\n    \"LTEM\": [\"LTEM\", \"BY\"],\n    \"NBIOT\": [\"NBIOT\"],\n    \"CELL_NAME\": [\"CELL_NAME\", \"CELLNAME\"],",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "COLUMN_MAP",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "COLUMN_MAP = {\n    \"ENODEBID\": [\"ENODEBID\", \"MRBTSID\", \"ENBID\"],\n    \"CELL_ID\": [\"CELL_ID\", \"CELLID\", \"CELL ID\", \"AC\"],\n    \"OPERATOR\": [\"OPERATOR\", \"OP\"],\n    \"MME_POOL\": [\"MME_POOL\", \"AI\"],\n    \"LTEM\": [\"LTEM\", \"BY\"],\n    \"NBIOT\": [\"NBIOT\"],\n    \"CELL_NAME\": [\"CELL_NAME\", \"CELLNAME\"],\n}\n# ===== MME POOL Rules =====",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "MME_RULES",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "MME_RULES = {\n    \"SOUTH\": {\"range\": range(24, 32), \"expected_mmegi\": \"32768\"},\n    \"NORTH\": {\"range\": range(24, 30), \"expected_mmegi\": \"32769\"},\n}\n# ===== CHBW / Band Columns =====\nBAND_COLUMNS = [\n    \"TEF_L8\", \"TEF_L18\", \"TEF_L21\", \"TEF_L23TD1\", \"TEF_L23TD2\",\n    \"TEF_L9\", \"TEF_L7\",\n    \"VF_L8\", \"VF_L21\", \"VF_IOT\", \"VF_L9\",\n]",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "BAND_COLUMNS",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "BAND_COLUMNS = [\n    \"TEF_L8\", \"TEF_L18\", \"TEF_L21\", \"TEF_L23TD1\", \"TEF_L23TD2\",\n    \"TEF_L9\", \"TEF_L7\",\n    \"VF_L8\", \"VF_L21\", \"VF_IOT\", \"VF_L9\",\n]\n# Debug mode\nDEBUG_MODE = True  \n# ===== Dynamic cell groups =====\nTDD_CELLS = [\"116\", \"126\", \"136\", \"117\", \"127\", \"137\"]   \nNBIOT_CELLS = [\"11\", \"21\", \"31\"]",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG_MODE",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "DEBUG_MODE = True  \n# ===== Dynamic cell groups =====\nTDD_CELLS = [\"116\", \"126\", \"136\", \"117\", \"127\", \"137\"]   \nNBIOT_CELLS = [\"11\", \"21\", \"31\"]",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "TDD_CELLS",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "TDD_CELLS = [\"116\", \"126\", \"136\", \"117\", \"127\", \"137\"]   \nNBIOT_CELLS = [\"11\", \"21\", \"31\"]",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "NBIOT_CELLS",
+        "kind": 5,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "NBIOT_CELLS = [\"11\", \"21\", \"31\"]",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "safe_text",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def safe_text(x, default=\"\"):\n    if x is None:\n        return default\n    try:\n        return str(x).strip()\n    except Exception:\n        return default\n# ---------- Parse XML ----------\ndef parse_xml(xml_path: Path):\n    \"\"\"",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "parse_xml",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def parse_xml(xml_path: Path):\n    \"\"\"\n    Parse XML and collect maps:\n      - lncel_map[(enode, cell)] -> {dist, dlChBw, ulChBw, chBw, params, frequency(if any)}\n      - lcell_map, catmcel_map, lnmmes, site_initial_mmegi (kept for backward compat)\n    \"\"\"\n    logging.info(f\"Parsing XML: {xml_path}\")\n    lncel_map = {}\n    lcell_map = {}\n    catmcel_map = {}",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "read_excel",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def read_excel(path: Path):\n    logging.info(\"Reading Excel: %s (sheet=%s)\", path, SHEET_NAME)\n    try:\n        df = pd.read_excel(path, sheet_name=SHEET_NAME, dtype=object)\n    except Exception as e:\n        logging.error(\"Failed to read excel: %s\", e)\n        raise\n    # normalize column names (uppercase)\n    df.columns = [str(c).strip().upper() for c in df.columns]\n    # map dynamic column names to canonical names defined in COLUMN_MAP",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "check_chbw_for_cell",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def check_chbw_for_cell(enode, cell, lncel_map):\n    \"\"\"\n    Return tuple:\n      (status, dl_val, ul_val, tdd_val, frequency)\n    status = PASS/FAIL/N/A\n    dl_val/ul_val for FDD cells, tdd_val for TDD cells\n    \"\"\"\n    key = (enode, cell)\n    if key not in lncel_map:\n        return (\"FAIL\", \"<none>\", \"<none>\", \"<none>\", \"<none>\")",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "build_report",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def build_report(xml_data, excel_df):\n    lncel_map = xml_data[\"lncel_map\"]\n    catmcel_map = xml_data[\"catmcel_map\"]\n    site_initial = xml_data[\"site_initial_mmegi\"]\n    lnmmes = xml_data[\"lnmmes\"]\n    rows = []\n    for _, row in excel_df.iterrows():\n        enode = safe_text(row.get(\"ENODEBID\", \"\"))\n        cell = safe_text(row.get(\"CELL_ID\", \"\"))\n        lncel_key = (enode, cell)",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def main():\n    try:\n        xml_data = parse_xml(XML_FILE_PATH)\n    except Exception as e:\n        logging.error(\"Aborting due to XML parse error: %s\", e)\n        return\n    try:\n        df = read_excel(EXCEL_FILE_PATH)\n    except Exception as e:\n        logging.error(\"Aborting due to Excel read error: %s\", e)",
+        "detail": "main",
+        "documentation": {}
+    }
+]
